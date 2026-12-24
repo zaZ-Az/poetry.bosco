@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Евгений Боско — стихи, биография и творчество</title>
+  <meta name="description" content="Официальная страница Евгения Боско: биография, стихи, интересы и ссылки на социальные сети.">
+  <meta property="og:title" content="Евгений Боско — стихи и творчество">
+  <meta property="og:description" content="Биография Евгения Боско, его стихи, интересы и официальные страницы в интернете.">
+  <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Евгений Боско — стихи и творчество">
+  <meta name="twitter:description" content="Биография Евгения Боско, его стихи, интересы и официальные страницы в интернете.">
+      <style>
+    :root {
+      --white: #ffffff;
+      --red: #c91922;
+      --red-dark: #9e1017;
+      --gray-950: #1c1c1c;
+      --gray-800: #393939;
+      --gray-650: #686868;
+      --gray-400: #bdbdbd;
+      --gray-200: #e7e7e7;
+      --gray-100: #f4f4f4;
+      --container: 1180px;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--gray-950);
+      background: var(--white);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--red);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--red);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .section {
+      padding: 112px 0;
+    }
+
+    .section--gray {
+      background: var(--gray-100);
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 54px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 64px);
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -.035em;
+    }
+
+    .section-heading p {
+      max-width: 580px;
+      margin: 22px 0 0;
+      color: var(--gray-650);
+      font-size: 17px;
+    }
+
+    .site-header {
+      position: absolute;
+      z-index: 5;
+      top: 0;
+      left: 0;
+      width: 100%;
+      color: var(--white);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 82px;
+      border-bottom: 1px solid rgba(255,255,255,.28);
+    }
+
+    .brand {
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: 24px;
+      text-decoration: none;
+      letter-spacing: -.03em;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav a {
+      color: var(--white);
+      font-size: 13px;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    .nav a:hover {
+      color: #f5b4b7;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      padding: 8px;
+      color: var(--white);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 760px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      color: var(--white);
+      background: var(--gray-950);
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 42%;
+      filter: grayscale(72%) contrast(1.06) brightness(.5);
+    }
+
+    .hero::after {
+      position: absolute;
+      inset: 0;
+      background: rgba(24,24,24,.38);
+      content: "";
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      padding: 160px 0 92px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+      gap: 60px;
+      align-items: end;
+    }
+
+    .hero h1 {
+      max-width: 720px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(58px, 9vw, 120px);
+      font-weight: 400;
+      line-height: .9;
+      letter-spacing: -.065em;
+    }
+
+    .hero-lead {
+      max-width: 475px;
+      margin: 30px 0 0;
+      color: #f1f1f1;
+      font-size: 18px;
+    }
+
+    .hero-note {
+      padding-left: 24px;
+      border-left: 3px solid var(--red);
+    }
+
+    .hero-note p {
+      margin: 0 0 22px;
+      color: #ededed;
+      font-family: var(--serif);
+      font-size: 22px;
+      line-height: 1.32;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 13px 24px;
+      border: 1px solid var(--red);
+      color: var(--white);
+      background: var(--red);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .button:hover {
+      border-color: var(--red-dark);
+      background: var(--red-dark);
+      transform: translateY(-2px);
+    }
+
+    .button--outline {
+      color: var(--gray-950);
+      background: var(--white);
+      border-color: var(--gray-950);
+    }
+
+    .button--outline:hover {
+      color: var(--white);
+      background: var(--gray-950);
+      border-color: var(--gray-950);
+    }
+
+    .intro-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 88px;
+      align-items: start;
+    }
+
+    .intro-copy {
+      max-width: 620px;
+    }
+
+    .intro-copy h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 70px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -.045em;
+    }
+
+    .intro-copy p {
+      margin: 26px 0 0;
+      color: var(--gray-650);
+      font-size: 18px;
+    }
+
+    .intro-mark {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--gray-400);
+      color: var(--red);
+      font-family: var(--serif);
+      font-size: 20px;
+    }
+
+    .bio-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 76px;
+      align-items: center;
+    }
+
+    .bio-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center;
+      filter: grayscale(35%) contrast(1.04);
+    }
+
+    .bio-copy h2 {
+      margin: 0 0 25px;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 66px);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -.045em;
+    }
+
+    .bio-copy p {
+      margin: 0 0 18px;
+      color: var(--gray-650);
+      font-size: 17px;
+    }
+
+    .bio-facts {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 34px;
+      padding-top: 25px;
+      border-top: 1px solid var(--gray-400);
+    }
+
+    .fact strong {
+      display: block;
+      color: var(--gray-950);
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 400;
+    }
+
+    .fact span {
+      display: block;
+      margin-top: 4px;
+      color: var(--gray-650);
+      font-size: 13px;
+    }
+
+    .problem-layout {
+      display: grid;
+      grid-template-columns: minmax(240px, .7fr) minmax(0, 1.3fr);
+      gap: 96px;
+    }
+
+    .problem-lead {
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 50px);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+
+    .problem-answer {
+      display: grid;
+      gap: 30px;
+    }
+
+    .answer-row {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      gap: 22px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--gray-400);
+    }
+
+    .answer-number {
+      color: var(--red);
+      font-family: var(--serif);
+      font-size: 28px;
+    }
+
+    .answer-row h3 {
+      margin: 0 0 7px;
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 400;
+    }
+
+    .answer-row p {
+      margin: 0;
+      color: var(--gray-650);
+    }
+
+    .poetry-layout {
+      display: grid;
+      grid-template-columns: 1fr .75fr;
+      gap: 78px;
+      align-items: center;
+    }
+
+    .poetry-image {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      filter: grayscale(65%) contrast(1.08);
+    }
+
+    .poetry-copy h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 65px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -.04em;
+    }
+
+    .poetry-copy p {
+      margin: 24px 0 30px;
+      color: var(--gray-650);
+      font-size: 17px;
+    }
+
+    .poetry-quote {
+      margin: 0 0 28px;
+      padding-left: 20px;
+      border-left: 3px solid var(--red);
+      color: var(--gray-800);
+      font-family: var(--serif);
+      font-size: 24px;
+      line-height: 1.3;
+    }
+
+    .interests {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .interests-image {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: 45% center;
+      filter: grayscale(80%) contrast(1.08);
+    }
+
+    .interest-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--gray-400);
+    }
+
+    .interest-list li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--gray-400);
+      font-family: var(--serif);
+      font-size: 28px;
+    }
+
+    .interest-list span {
+      color: var(--red);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .social-layout {
+      display: grid;
+      grid-template-columns: .7fr 1.3fr;
+      gap: 82px;
+      align-items: start;
+    }
+
+    .social-intro h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 62px);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -.045em;
+    }
+
+    .social-intro p {
+      margin: 24px 0 0;
+      color: var(--gray-650);
+      font-size: 17px;
+    }
+
+    .social-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      padding: 17px 20px;
+      border-radius: 10px;
+      color: var(--white);
+      background: var(--gray-800);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    .social-link:hover {
+      background: var(--red);
+      transform: translateY(-2px);
+    }
+
+    .social-link svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+    }
+
+    .contact-section {
+      padding: 92px 0;
+      color: var(--white);
+      background: var(--gray-950);
+    }
+
+    .contact-layout {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .contact-section h2 {
+      max-width: 700px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(42px, 6vw, 78px);
+      font-weight: 400;
+      line-height: .98;
+      letter-spacing: -.05em;
+    }
+
+    .contact-section p {
+      max-width: 390px;
+      margin: 20px 0 0;
+      color: #cfcfcf;
+    }
+
+    .footer {
+      padding: 28px 0;
+      color: var(--gray-650);
+      background: var(--white);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer a {
+      color: var(--gray-800);
+      text-decoration: none;
+    }
+
+    @media (max-width: 800px) {
+      .container {
+        width: min(var(--container), calc(100% - 32px));
+      }
+
+      .section {
+        padding: 76px 0;
+      }
+
+      .header-inner {
+        min-height: 70px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav {
+        position: absolute;
+        top: 70px;
+        right: 16px;
+        left: 16px;
+        display: none;
+        padding: 12px;
+        border: 1px solid rgba(255,255,255,.25);
+        background: rgba(28,28,28,.97);
+      }
+
+      .nav.is-open {
+        display: grid;
+      }
+
+      .nav a {
+        padding: 11px 8px;
+      }
+
+      .hero {
+        min-height: 690px;
+      }
+
+      .hero-content {
+        padding: 130px 0 58px;
+      }
+
+      .hero-grid,
+      .intro-layout,
+      .bio-layout,
+      .problem-layout,
+      .poetry-layout,
+      .interests,
+      .social-layout {
+        grid-template-columns: 1fr;
+        gap: 42px;
+      }
+
+      .hero-grid {
+        align-items: start;
+      }
+
+      .hero h1 {
+        font-size: clamp(58px, 17vw, 94px);
+      }
+
+      .hero-lead {
+        font-size: 16px;
+      }
+
+      .hero-note {
+        max-width: 390px;
+      }
+
+      .bio-photo {
+        aspect-ratio: 4 / 4.5;
+      }
+
+      .poetry-layout .poetry-image {
+        order: 2;
+      }
+
+      .social-links {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-layout,
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 460px) {
+      .section-heading {
+        margin-bottom: 36px;
+      }
+
+      .bio-facts {
+        grid-template-columns: 1fr;
+      }
+
+      .interest-list li {
+        font-size: 24px;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+<link rel="canonical" href="https://poetry.bosco.ru/">
+<meta property="og:url" content="https://poetry.bosco.ru/">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Евгений Боско</a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#about">О биографии</a>
+        <a href="#poetry">Стихи</a>
+        <a href="#interests">Интересы</a>
+        <a href="#links">Ссылки</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/images/attachment-5.jpg" alt="Евгений Боско смотрит в камеру" fetchpriority="high">
+      <div class="hero-content">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Литература · чувства · наблюдения</p>
+            <h1 id="hero-title">Евгений<br>Боско</h1>
+            <p class="hero-lead">Молодой автор, который превращает идеи, эмоции и чувства в стихи.</p>
+          </div>
+          <div class="hero-note">
+            <p>Читайте тексты, следите за новыми публикациями и оставайтесь рядом с автором.</p>
+            <a class="button" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">Читать стихи</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container intro-layout">
+        <div class="intro-copy">
+          <p class="eyebrow">О странице</p>
+          <h2 id="about-title">Слово как способ услышать себя.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>Это личное пространство Евгения Боско — автора, который начал писать после любви к литературе и чтению. Здесь собраны основные факты о нём и пути, по которым можно следить за его творчеством.</p>
+          <p class="intro-mark">«В стихах высказываю свои идеи, эмоции, чувства».</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray" aria-labelledby="bio-title">
+      <div class="container bio-layout">
+        <img class="bio-photo" src="assets/images/attachment-2.jpg" alt="Евгений Боско с гитарой на природе" loading="lazy">
+        <div class="bio-copy">
+          <p class="eyebrow">Биография</p>
+          <h2 id="bio-title">От чтения —<br>к собственным строкам.</h2>
+          <p>С детства Евгений любит читать литературу. Постепенно накопленные знания и интерес к слову привели его к стихам: в них он говорит о своих идеях, эмоциях и чувствах.</p>
+          <p>Евгений Боско родился 2 января 2010 года. Сейчас он учится на втором курсе КСТ по специальности «Архитектурное дело». В будущем автор надеется расширить свою аудиторию до 100 тысяч читателей.</p>
+          <div class="bio-facts">
+            <div class="fact">
+              <strong>02.01.2010</strong>
+              <span>Дата рождения</span>
+            </div>
+            <div class="fact">
+              <strong>КСТ</strong>
+              <span>Архитектурное дело</span>
+            </div>
+            <div class="fact">
+              <strong>100 000</strong>
+              <span>Желаемый охват читателей</span>
+            </div>
+            <div class="fact">
+              <strong>Автор</strong>
+              <span>Стихи о личном и важном</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="container problem-layout">
+        <div>
+          <p class="eyebrow">Зачем читать</p>
+          <h2 class="problem-lead" id="problem-title">Иногда собственным мыслям не хватает формы.</h2>
+        </div>
+        <div class="problem-answer">
+          <div class="answer-row">
+            <div class="answer-number">01</div>
+            <div>
+              <h3>Эмоции становятся словами</h3>
+              <p>Поэзия помогает заметить переживание, назвать его и увидеть с другой стороны.</p>
+            </div>
+          </div>
+          <div class="answer-row">
+            <div class="answer-number">02</div>
+            <div>
+              <h3>Личные идеи находят читателя</h3>
+              <p>Стихи Евгения — это открытый разговор о чувствах, впечатлениях и внутренних наблюдениях.</p>
+            </div>
+          </div>
+          <div class="answer-row">
+            <div class="answer-number">03</div>
+            <div>
+              <h3>Новые тексты всегда рядом</h3>
+              <p>Следить за публикациями можно через страницу автора и Telegram-канал со стихами.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray" id="poetry" aria-labelledby="poetry-title">
+      <div class="container poetry-layout">
+        <img class="poetry-image" src="assets/images/attachment-4.jpg" alt="Евгений Боско читает книгу" loading="lazy">
+        <div class="poetry-copy">
+          <p class="eyebrow">Поэзия</p>
+          <h2 id="poetry-title">Тексты, которые начинаются с личного.</h2>
+          <p class="poetry-quote">«Стихи — это возможность оставить чувство в точной форме».</p>
+          <p>В центре творчества Евгения — искреннее высказывание. Его стихи растут из любви к литературе и желания поделиться тем, что обычно остаётся внутри.</p>
+          <a class="button button--outline" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">Перейти к стихам</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interests" aria-labelledby="interests-title">
+      <div class="container interests">
+        <div>
+          <p class="eyebrow">Вне литературы</p>
+          <h2 class="section-heading" id="interests-title">Другие ритмы и стратегии.</h2>
+          <img class="interests-image" src="assets/images/attachment-1.jpg" alt="Гитары Евгения Боско" loading="lazy">
+        </div>
+        <div>
+          <p class="section-heading">Творчество существует не только на странице. Вдохновение поддерживают занятия, где важны слух, внимание и умение видеть следующий ход.</p>
+          <ul class="interest-list">
+            <li>Шахматы <span>логика</span></li>
+            <li>Гитара <span>ритм</span></li>
+            <li>Покер <span>стратегия</span></li>
+            <li>Чтение <span>основа</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray" id="links" aria-labelledby="links-title">
+      <div class="container social-layout">
+        <div class="social-intro">
+          <p class="eyebrow">Оставаться на связи</p>
+          <h2 id="links-title">Выберите удобную площадку.</h2>
+          <p>Подписывайтесь, читайте новые публикации и наблюдайте за развитием автора в разных форматах.</p>
+        </div>
+        <div class="social-links">
+          <a class="social-link" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">
+            <span>Стихи.ру</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="social-link" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">
+            <span>Telegram</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="social-link" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">
+            <span>Telegram-канал со стихами</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="social-link" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">
+            <span>TikTok</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="social-link" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">
+            <span>Instagram</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">Следующая строка — онлайн</p>
+          <h2 id="contact-title">Читайте, слушайте тишину между строк.</h2>
+          <p>Откройте страницу Евгения Боско на Стихи.ру или выберите любую социальную площадку.</p>
+        </div>
+        <a class="button" data-cta href="https://poetry.bosco.ru?utm_source=poetry.bosco.ru" target="_blank" rel="noopener">Открыть страницу автора</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© Евгений Боско</span>
+      <a href="#top">Вернуться наверх</a>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('#main-nav');
+
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    });
+
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Открыть меню');
+      });
+    });
+  </script>
+<script>
+(function () {
+  var visitor = new URLSearchParams(window.location.search);
+  document.querySelectorAll("a[data-cta]").forEach(function (link) {
+    var target = new URL(link.href);
+    var source = target.searchParams.get("utm_source");
+    target.searchParams.delete("utm_source");
+    visitor.forEach(function (value, name) {
+      target.searchParams.set(name, value);
+    });
+    if (source !== null) {
+      target.searchParams.set("utm_source", source);
+    }
+    link.href = target.toString();
+  });
+})();
+</script>
+</body>
+</html>
